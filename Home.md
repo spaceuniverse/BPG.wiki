@@ -1,0 +1,1 @@
+You can collect points from mouse moves, and then approximate them by Bezier curve ^2
